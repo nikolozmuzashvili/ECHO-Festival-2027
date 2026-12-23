@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "LUNA NOVA",
+    "genre": "EDM",
+    "country": "GEORGIA",
+    "stage": "MAINSTAGE",
+    "color": "#9b76e8"
+  },
+  {
+    "id": 2,
+    "name": "ALEX MORPH",
+    "genre": "Techno",
+    "country": "GERMANY",
+    "stage": "UNDERGROUND",
+    "color": "#e879b6"
+  },
+  {
+    "id": 3,
+    "name": "MIRA SOL",
+    "genre": "House",
+    "country": "SPAIN",
+    "stage": "SUNSET",
+    "color": "#e8a66f"
+  },
+  {
+    "id": 4,
+    "name": "NORTHWAVE",
+    "genre": "Trance",
+    "country": "SWEDEN",
+    "stage": "PULSE",
+    "color": "#6fc7d9"
+  },
+  {
+    "id": 5,
+    "name": "KAIRO",
+    "genre": "EDM",
+    "country": "NETHERLANDS",
+    "stage": "MAINSTAGE",
+    "color": "#9c8cf2"
+  },
+  {
+    "id": 6,
+    "name": "VELVET NOIR",
+    "genre": "Techno",
+    "country": "FRANCE",
+    "stage": "UNDERGROUND",
+    "color": "#d77cae"
+  },
+  {
+    "id": 7,
+    "name": "SOLARIS",
+    "genre": "House",
+    "country": "ITALY",
+    "stage": "SUNSET",
+    "color": "#e6bd72"
+  },
+  {
+    "id": 8,
+    "name": "NEON THEORY",
+    "genre": "EDM",
+    "country": "UK",
+    "stage": "MAINSTAGE",
+    "color": "#a88bea"
+  },
+  {
+    "id": 9,
+    "name": "ASTRA",
+    "genre": "Trance",
+    "country": "POLAND",
+    "stage": "PULSE",
+    "color": "#73b9df"
+  },
+  {
+    "id": 10,
+    "name": "DARK MATTER",
+    "genre": "Techno",
+    "country": "BELGIUM",
+    "stage": "UNDERGROUND",
+    "color": "#c477c7"
+  },
+  {
+    "id": 11,
+    "name": "MILA RAY",
+    "genre": "House",
+    "country": "PORTUGAL",
+    "stage": "SUNSET",
+    "color": "#dca66f"
+  },
+  {
+    "id": 12,
+    "name": "ECHO KID",
+    "genre": "EDM",
+    "country": "GEORGIA",
+    "stage": "MAINSTAGE",
+    "color": "#8f80e9"
+  },
+  {
+    "id": 13,
+    "name": "ORBITAL DREAM",
+    "genre": "Trance",
+    "country": "UK",
+    "stage": "PULSE",
+    "color": "#72c9c0"
+  },
+  {
+    "id": 14,
+    "name": "ZERO GRAVITY",
+    "genre": "Techno",
+    "country": "CZECHIA",
+    "stage": "UNDERGROUND",
+    "color": "#c27ce2"
+  },
+  {
+    "id": 15,
+    "name": "AMBER SKY",
+    "genre": "House",
+    "country": "GREECE",
+    "stage": "SUNSET",
+    "color": "#e9b77c"
+  }
+]
